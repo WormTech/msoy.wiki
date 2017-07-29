@@ -1,1 +1,3 @@
 Welcome to the NuWhirled wiki!
+
+This is supposed to be the successor to Whirled, a great game that once was popular. Of course, all online games had to die. Whirled met its end on April 8, 2017. On that day, it mysteriously disappeared. Nobody knows why, but presumably the people that owned it never fixed it. If Whirled ever comes back (which at this point is as likely as Half Life 3 coming out), this game will close until it dies again.
